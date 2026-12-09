@@ -1,11 +1,11 @@
 packer {
   required_plugins {
     amazon = {
-      version = ">= 1.2.6"
+      version = "1.3.9"
       source  = "github.com/hashicorp/amazon"
     }
     ansible = {
-      version = ">= 1.0.0"
+      version = "1.1.3"
       source  = "github.com/hashicorp/ansible"
     }
   }
