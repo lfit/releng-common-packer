@@ -1,11 +1,11 @@
 packer {
   required_plugins {
     openstack = {
-      version = ">= 1.0.0"
+      version = "1.1.4"
       source  = "github.com/hashicorp/openstack"
     }
     ansible = {
-      version = ">= 1.0.0"
+      version = "1.1.3"
       source  = "github.com/hashicorp/ansible"
     }
   }

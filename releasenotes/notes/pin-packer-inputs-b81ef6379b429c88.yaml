@@ -1,0 +1,12 @@
+---
+# SPDX-License-Identifier: EPL-1.0
+# SPDX-FileCopyrightText: 2026 The Linux Foundation
+security:
+  - |
+    The HCL templates now require the plugin versions used by the Packer
+    1.9.1 verification job: Amazon 1.3.9, Ansible 1.1.3, Docker 1.1.1,
+    and OpenStack 1.1.4. A fresh ``packer init`` no longer picks up newer
+    versions without a template change. Consumers that use common-packer
+    as a submodule must update their submodule revision to pick up the pins.
+    Gerrit verification also pins the setup-packer action to the commit
+    for v3.4.0; the Packer CLI version remains 1.9.1.
